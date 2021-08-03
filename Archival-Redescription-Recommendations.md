@@ -95,13 +95,26 @@ As I have previously proposed, the definition of records Creators should be exte
    - Variant Title – According to DACS 7.1.7 “if the collection [in our case, item] has been known by a variant title, and the repository wishes to retain a record of the variant title, record that title in a note.” If you wish to preserve the title for later historical analysis and reflection, this information could be stored as such a note within the EAD of the finding aid and archived for access when necessary.
     - Any item titles revised by archivist should be accompanied by a note with the type “processing” which states: “The title of this item was audited in [Month] of [Year] to remove offensive language.” 
 
-Examples: 
+    Examples: 
 
-Previous Title: Map showing the distribution of the slave population on the Souther States 
+    Previous Title: Map showing the distribution of the slave population on the Souther States 
 
-Proposed New Title: Map Showing the Distribution of Enslaved Population of the Southern States
+    Proposed New Title: Map Showing the Distribution of Enslaved Population of the Southern States
 
-Processing Notes: The title of this item was audited in March of 2021 to remove offensive language. The original language used to describe this item has been captured as “variant title” in an archived version of this finding aid.
+    Processing Notes: The title of this item was audited in March of 2021 to remove offensive language. The original language used to describe this item has been captured as “variant title” in an archived version of this finding aid.
 
+- Item Level Abstracts:
+    - When appropriate, abstracts can be added to individual items (entered into EAD as \<note type="abstract"\>), to further contextualize and to inform the patron of various power structures and narratives at play. This would also be the ideal place to shed light on individuals who are not identified as creators of the records as a whole, but who are of importance and may be otherwise obscured in the collection description. If the abstract element is used to emphasize narratives and to illustrate power structures, an outsider should not be the primary source of this information. As such, direct community engagement and expertise is required. 
+   - Additionally, the description can be used to provide a more nuanced account of how an item relates to a specific individual or community and its historical significance. If used for the latter, the community identified as stakeholders for this record must be consulted and should be directly responsible for creating this description.
+   - Finally, this is also the place to contextualize any creator-supplied language that carries harmful and offensive language. Examples: 
+Organization names that include outdated terms (for example, The National Association for the Advancement of Colored People)
+An individual identifying themselves by a term that is no longer favored by people within that group
+Title or language from a published book, article, film, or song, especially given that these types of resources are often referenced outside of the holding institution.
 
+   Example: 
+   [The Battle of Bushy Run](https://digital.library.pitt.edu/islandora/object/pitt%3A00awk9211m#page/1/mode/2up/search/%22indian%22) (digital object currently accessible via ULS Digital Collections)
+
+   The full title of this object is The Battle of Bushy Run: **The most decisive victory in all history gained by the white man over the American Indian.**  
+
+   While they may be apparent to an archivist, well-informed researcher, or historian, the power structures at play, and the specific narratives this object is meant to present, should be explicitly defined. By highlighting who wrote this book, for what audience, and how this represents a very white-euro centric view of 18th-century colonial and Indigenous American interactions, the object itself (while still problematic in its ideology) serves as an example for digital users of the one-sided nature of many archival documents.
 
