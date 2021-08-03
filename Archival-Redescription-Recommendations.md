@@ -35,7 +35,7 @@ A thorough review of **all** descriptions is necessary in order to create an arc
 
 - How is it that this particular record (on a collection or item level) came to be, rather than another? What instance, or person(s), made this record possible?
 
-- Are we restricting the “creator” to the corporate body, person, or family responsible for an entire body of materials? In doing so, **whose voices have we suppressed?** What other communities or individuals can be identified as creators of these records under the following definition: *In addition to the corporate body, person, or family responsible for an entire body of materials, the individuals and communities that interacted, intersected, influenced, or allowed the creation of the records should also be identified as records creators. Otherwise, we prioritize one voice over another.*
+- Are we restricting the “creator” to the corporate body, person, or family responsible for an entire body of materials? In doing so, **whose voices have we suppressed?** What other communities or individuals can be identified as creators of these records under the following definition: *In addition to the corporate body, person, or family responsible for an entire body of materials, the individuals and communities that interacted, intersected, influenced, or allowed the creation of the records should also be identified as records creators. * Otherwise, we prioritize one voice over another.
 
 - How does the existence of the record, in its current state of description dehumanize, objectify, subvert or degrade cultures and individuals described?
 
@@ -43,5 +43,65 @@ A thorough review of **all** descriptions is necessary in order to create an arc
   - Think of the language currently used to describe the records. Are they in the language of the community from which they originate?
   - Are the terms used to describe the records those currently used by communities and individuals to define themselves? 
   - Have we highlighted collections and objects not immediately identifiable as related to specific communities, so that they can be researched and referenced as part of their history?
+
+## Application
+
+The questions posed above should inform the next step(s) in the process of redescription, alongside that of the recommendations and knowledge of community stakeholders (when appropriate). 
+
+### Revising Biog/Hist Notes and Collection Overviews
+
+- Review the biog/hist note in finding aids to ensure it provides historical/biographical information on **all** creators, using the extended definition of creator posed above. This may result in shorter biographical sketches for some creators, where necessary. In doing so, we are decentering the dominant voice of the records and broadening the archival record. 
+
+- Remove passive voice when describing oppressive relationships.
+
+- Make sure oppressive relationships and power relations are clearly defined.
+
+- Decentralize race and ethnicity in favor of focusing the humanity of the individual. Destabilize whiteness and challenge this as the default. For example, when describing a POC Creator, we often define and describe their racial identity. (example: Jonny Gammage, a Black businessman.) Yet, we fail to define and describe white creators in the same way. In doing so, we operate under the assumption of a white default. Challenge this notion by calling out the whiteness of a creator. 
+
+- Remove flowery/valorizing language to describe creators, especially those who have historically been identified through their positions of power and dominance within society.
+
+- Use accurate and strong language when appropriate. Do not let your discomfort with the terms censor the materials. Strong language should be used to make the information more accurate and to better convey the weight of an event (examples: lynching, rape, murder, police brutality, harassment, etc). However, this does not mean uncomfortable language should be used when the terms actively distort and misrepresent a community or individual (example: “indian,” “n---ger,” “slave” etc). 
+
+- When possible, try to convey both the narrative of the records and the counter-narrative. While this body of information may tell one story, what other stories exist? Are there other, related resources that help to illustrate this counter-narrative? If so, point to them.
+
+- When appropriate and when possible, engage the community represented, responsible for, or emotionally invested in, the records to help construct the biographical/historical description.
+
+### Revising Creators and Named Entities
+
+As I have previously proposed, the definition of records Creators should be extended to the following: *In addition to the corporate body, person, or family responsible for an entire body of materials, the individuals and communities that interacted, intersected, influenced, or allowed the creation of the records should also be identified as records creators. * Otherwise, we prioritize one voice over another. In keeping in line with this new definition, it is recommended that in addition to listing the primary record Creator, we should take care to identify and list additional records Creators.
+
+- When Creator names are used as authoritative access points:
+    - Although not always adequate, controlled vocabularies such as the Library of Congress Name Authority should be used when creating authoritative access points for Creators. This will ensure that the records are easily accessed and referenced for those relying on LCNAF as the authoritative form of a name. Through the title and description of an item, we can provide variant forms of a name that may be more preferred by the individual/community, but not recognized as the authoritative form within a controlled vocabulary. If a LCNAF term does not exist, use a similar syntax (Last Name, First Name, YYYY-YYYY).
+
+- When Creator names are used in the description or title of an item:
+    - Current Records: The names currently employed by the individual to describe themselves should be employed. We must recognize that identity and gender are complex and fluid. They are not set in stone and can change over the life of an individual. As such, we are required to review our records to make sure we use names appropriately and accurately.
+
+    - Historical Records: The likelihood that the name of an individual no longer alive today will change is slim, but how we identify persons within our historical records still requires careful thought and analysis. Names are imbued with power and help to define social and personal identity. The way we name something, or someone, matters. For example, by referring to a woman primarily through her husband, we reinforce gendered power structures. Another example would be referring to a historical person using a name they chose to renounce. In doing so, we strip them of authority and power.
+ 
+    Examples: Mrs. Charles Pace vs. Frankie M Pace,  Malcolm Little vs. Malcolm X
+ 
+    Additionally, we can reinforce power structures when we choose to name otherwise unidentified persons through their enslavement to another.
+ 
+    Example: The slave of X vs. Nameless* person enslaved by X
+ 
+    While traditionally not recognized as a “creator” in archival collections, enslaved persons are often the very reason for many records created. Consider a bill of sale or property inventory. Their bodies made that record. As such, they should be identified as creators.
+ 
+*Here nameless should be used to denote a person whose name is unknown, rather than a person without a name. This individual had a name, yet it has become lost to us.
+
+### Revising Item Level Metadata 
+
+- Titles:
+   - If the title of an item listed in a finding aid contains archivist supplied language that is offensive, harmful, or degrading language that misrepresents a community or an individual, the title should be edited and replaced. 
+   - Variant Title – According to DACS 7.1.7 “if the collection [in our case, item] has been known by a variant title, and the repository wishes to retain a record of the variant title, record that title in a note.” If you wish to preserve the title for later historical analysis and reflection, this information could be stored as such a note within the EAD of the finding aid and archived for access when necessary.
+    - Any item titles revised by archivist should be accompanied by a note with the type “processing” which states: “The title of this item was audited in [Month] of [Year] to remove offensive language.” 
+
+Examples: 
+
+Previous Title: Map showing the distribution of the slave population on the Souther States 
+
+Proposed New Title: Map Showing the Distribution of Enslaved Population of the Southern States
+
+Processing Notes: The title of this item was audited in March of 2021 to remove offensive language. The original language used to describe this item has been captured as “variant title” in an archived version of this finding aid.
+
 
 
