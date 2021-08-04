@@ -46,7 +46,7 @@ A thorough review of **all** descriptions is necessary in order to create an arc
 
 ## Application
 
-The questions posed above should inform the next step(s) in the process of redescription, alongside that of the recommendations and knowledge of community stakeholders (when appropriate). 
+The questions posed above should inform the next step(s) in the process of redescription, alongside that of the recommendations and knowledge of community stakeholders (when appropriate). In all cases, an unedited version of a finding aid should be kept for later historical analysis and to be transparent of our interventions as archivists.
 
 ### Revising Biog/Hist Notes and Collection Overviews
 
@@ -92,8 +92,8 @@ As I have previously proposed, the definition of records Creators should be exte
 
 - Titles:
    - If the title of an item listed in a finding aid contains archivist supplied language that is offensive, harmful, or degrading language that misrepresents a community or an individual, the title should be edited and replaced. 
-   - Variant Title – According to DACS 7.1.7 “if the collection [in our case, item] has been known by a variant title, and the repository wishes to retain a record of the variant title, record that title in a note.” If you wish to preserve the title for later historical analysis and reflection, this information could be stored as such a note within the EAD of the finding aid and archived for access when necessary.
-    - Any item titles revised by archivist should be accompanied by a note with the type “processing” which states: “The title of this item was audited in [Month] of [Year] to remove offensive language.” 
+   - Variant Title – According to DACS 7.1.7 “if the collection [in our case, item] has been known by a variant title, and the repository wishes to retain a record of the variant title, record that title in a note.” If you wish to preserve the title for later historical analysis and reflection, while also making the previous title readily apparent to researchers, this information could be stored as such a note within the EAD of the finding aid. 
+    - Any item titles revised by archivist should be accompanied by a note with the type “processing” which states: “The title of this item was audited in [Month] of [Year] to remove offensive language.” If you so choose to add the "variant title" additional context of why the title was changed would be ideal.
 
     Examples: 
 
