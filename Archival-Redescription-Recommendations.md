@@ -7,6 +7,7 @@ Many of these recommendations have been expressed by others committed to reparat
 - [The Archivist's Task Force on Racism: Report to the Archivist, National Archives, April 20, 2021.](https://www.archives.gov/files/news/archivists-task-force-on-racism-report.pdf)
 - [Archives for Black Lives in Philadelphia: Anti-Racist Description Resources](https://archivesforblacklives.files.wordpress.com/2019/10/ardr_final.pdf)
 - [Proffit, Merrillee. “Reimagine Descriptive Workflows in Libraries and Archives,” in Hanging Together: the OCLC Research Blog. 2021-05-06.](https://hangingtogether.org/?p=9309)
+- [Reimagine Descriptive Workflows: A Community-informed Agenda for Reparative and Inclusive Descriptive Practice](https://www.oclc.org/content/dam/research/publications/2022/oclcresearch-reimagine-descriptive-workflows.pdf)
 
 
 ## Immediate Action 
@@ -17,14 +18,15 @@ However, this doesn’t mean that immediate action cannot be taken to reduce the
 
 - Develop an easily accessible document (ideally a webpage living in the same platform where finding aids are served to the public) where patrons can be educated on the differences between creator-supplied metadata and archivist supplied description and efforts to address the latter. 
 
-- Implement a new, standardized note at the topmost level of finding aids identified as containing problematic language with the label (or type) of “Content Advisory” that states the following: 
-  - “This finding aid contains records that have been flagged as including Creator-supplied language that is offensive or harmful. Researchers should bear this in mind when accessing. For more information on language in Archival Description, please visit our “A Notice on Harmful, Offensive, or Misrepresentative Archival Description and Language” page." -- The 'Notice of Harmful, Offensive, or Misrepresentative Archival Description' references the suggested webpage described above.
+- Implement a new, standardized note at the topmost level of finding aids identified as containing creator-supplied problematic language that states the following: “CONTENT WARNING -- This finding aid contains records that have been identified as including offensive, harmful, racist, or misrepresentative creator-supplied language. In keeping with archival best practice, this language has been retained to preserve the context of the records. In keeping but acknowledging this language, A&SC hopes to encourage critical assessment and questioning of historical materials. Researchers should bear this in mind when accessing."
+- Implement language for the revision description field of finding aids that have undergone descriptive changes due to archivist-supplied language that states the following: "Revisions were made to this finding aid in [MONTH YEAR] to address offensive, harmful, racist, or misrepresentative language."
 
-- Ensure communication is open and accessible so that, when outdated, racist, or harmful language is found by patrons, they have the means to communicate to archivists. This has been implemented by several institutions, however, [Princeton Univeristy Library](https://findingaids.princeton.edu/) seems to have led this initiative with their "Suggest a Correction" link that can be found on all finding aids. [example](https://findingaids.princeton.edu/catalog/C1052_c01). For a finding aid, it is ideal to have this appear on each series level. 
+
+- Ensure communication is open and accessible so that, when outdated, racist, or harmful language is found by patrons, they have the means to communicate to archivists. This has been implemented by several institutions, however, [Princeton Univeristy Library](https://findingaids.princeton.edu/) seems to have led this initiative with their "Suggest a Correction" link that can be found on all finding aids.
 
 ## Analysis 
 
-A thorough review of **all** descriptions is necessary in order to create an archival environment where all communities and identities are welcomed, adequately represented, and appropriately described. We may begin with the collections identified using scripts and automation, but ultimately, all the memories we steward deserve the same level of review. This type of review requires careful consideration and thoughtful analysis. The following questions may help to inform broader representation in archival description: 
+A thorough review of **all** finding aids is necessary in order to create an archival environment where all communities and identities are welcomed, adequately represented, and appropriately described. We may begin with the collections identified using scripts and automation, but ultimately, all the records we steward deserve the same level of review. This type of review requires careful consideration and thoughtful analysis. The following questions may help to inform broader representation in archival description: 
 
 - For what purpose were these records created?
    - Whose perspective are they meant to convey?
@@ -37,7 +39,7 @@ A thorough review of **all** descriptions is necessary in order to create an arc
 
 - Are we restricting the “creator” to the corporate body, person, or family responsible for an entire body of materials? In doing so, **whose voices have we suppressed?** What other communities or individuals can be identified as creators of these records under the following definition: *In addition to the corporate body, person, or family responsible for an entire body of materials, the individuals and communities that interacted, intersected, influenced, or allowed the creation of the records should also be identified as records creators.* Otherwise, we prioritize one voice over another.
 
-- How does the existence of the record, in its current state of description dehumanize, objectify, subvert or degrade cultures and individuals described?
+- How does the existence of the records in this collection, in their current state of description, dehumanize, objectify, subvert or degrade cultures and individuals described?
 
 - Who are the records currently most accessible to?
   - Think of the language currently used to describe the records. Are they in the language of the community from which they originate?
@@ -46,7 +48,7 @@ A thorough review of **all** descriptions is necessary in order to create an arc
 
 ## Application
 
-The questions posed above should inform the next step(s) in the process of redescription, alongside that of the recommendations and knowledge of community stakeholders (when appropriate). In all cases, an unedited version of a finding aid should be kept for later historical analysis and to be transparent of our interventions as archivists.
+The questions posed above should inform the the process of  **description** and **redescription**, alongside that of the recommendations and knowledge of community stakeholders (when appropriate and possible). In all cases, an unedited version of a finding aid should be kept for later historical analysis and to be transparent of our interventions as archivists.
 
 ### Revising Biog/Hist Notes and Collection Overviews
 
@@ -56,11 +58,11 @@ The questions posed above should inform the next step(s) in the process of redes
 
 - Make sure oppressive relationships and power relations are clearly defined.
 
-- Decentralize race and ethnicity in favor of focusing the humanity of the individual. Destabilize whiteness and challenge this as the default. For example, when describing a POC Creator, we often define and describe their racial identity. (example: Jonny Gammage, a Black businessman.) Yet, we fail to define and describe white creators in the same way. In doing so, we operate under the assumption of a white default. Challenge this notion by calling out the whiteness of a creator. 
+- Decentralize race and ethnicity in favor of focusing the humanity of the individual. Destabilize whiteness and challenge this as the default. For example, when describing a POC Creator, we often define and describe their racial identity. (example: Jonny Gammage, a Black businessman.) Yet, we fail to define and describe white creators in the same way. In doing so, we operate under the assumption of a white default. Challenge this notion by **calling out the whiteness of a creator**. 
 
 - Remove flowery/valorizing language to describe creators, especially those who have historically been identified through their positions of power and dominance within society.
 
-- Use accurate and strong language when appropriate. Do not let your discomfort with the terms censor the materials. Strong language should be used to make the information more accurate and to better convey the weight of an event (examples: lynching, rape, murder, police brutality, harassment, etc). However, this does not mean uncomfortable language should be used when the terms actively distort and misrepresent a community or individual (example: “indian,” “n---ger,” “slave” etc). 
+- Use accurate and strong language when appropriate. Do not let your discomfort with the terms censor the materials. Strong language should be used to make the information more accurate and to better convey the weight of an event (examples: lynching, rape, murder, police brutality, harassment, etc). However, this does not mean uncomfortable language should be used when the terms actively distort and misrepresent a community or individual (example: “indian,” “slave” etc). 
 
 - When possible, try to convey both the narrative of the records and the counter-narrative. While this body of information may tell one story, what other stories exist? Are there other, related resources that help to illustrate this counter-narrative? If so, point to them.
 
@@ -92,8 +94,7 @@ As I have previously proposed, the definition of records Creators should be exte
 
 - Titles:
    - If the title of an item listed in a finding aid contains archivist supplied language that is offensive, harmful, or degrading language that misrepresents a community or an individual, the title should be edited and replaced. 
-   - Variant Title – According to DACS 7.1.7 “if the collection [in our case, item] has been known by a variant title, and the repository wishes to retain a record of the variant title, record that title in a note.” If you wish to preserve the title for later historical analysis and reflection, while also making the previous title readily apparent to researchers, this information could be stored as such a note within the EAD of the finding aid. 
-    - Any item titles revised by archivist should be accompanied by a note with the type “processing” which states: “The title of this item was audited in [Month] of [Year] to remove offensive language.” If you so choose to add the "variant title" additional context of why the title was changed would be ideal.
+    - Any item titles revised by archivist should be accompanied by a revision description note which states who made changes, when and why. standardized language has been provided above.
 
     Examples: 
 
@@ -101,22 +102,13 @@ As I have previously proposed, the definition of records Creators should be exte
 
     Proposed New Title: Map Showing the Distribution of Enslaved Population of the Southern States
 
-    Processing Notes: The title of this item was audited in March of 2021 to remove offensive language. The original language used to describe this item has been captured as “variant title” in an archived version of this finding aid.
+    Revision Description: "Revisions were made to this finding aid in April 2022 to address offensive, harmful, racist, or misrepresentative language."
 
 - Item Level Abstracts:
     - When appropriate, abstracts can be added to individual items (entered into EAD as \<note type="abstract"\>), to further contextualize and to inform the patron of various power structures and narratives at play. This would also be the ideal place to shed light on individuals who are not identified as creators of the records as a whole, but who are of importance and may be otherwise obscured in the collection description. If the abstract element is used to emphasize narratives and to illustrate power structures, an outsider should not be the primary source of this information. As such, direct community engagement and expertise is required. 
    - Additionally, the description can be used to provide a more nuanced account of how an item relates to a specific individual or community and its historical significance. If used for the latter, the community identified as stakeholders for this record must be consulted and should be directly responsible for creating this description.
-   - Finally, this is also the place to contextualize any creator-supplied language that carries harmful and offensive language. Examples: 
-Organization names that include outdated terms (for example, The National Association for the Advancement of Colored People)
-An individual identifying themselves by a term that is no longer favored by people within that group
-Title or language from a published book, article, film, or song, especially given that these types of resources are often referenced outside of the holding institution.
 
-   Example: 
-   [The Battle of Bushy Run](https://digital.library.pitt.edu/islandora/object/pitt%3A00awk9211m#page/1/mode/2up/search/%22indian%22) (digital object currently accessible via ULS Digital Collections)
-
-   The full title of this object is The Battle of Bushy Run: **The most decisive victory in all history gained by the white man over the American Indian.**  
-
-   While they may be apparent to an archivist, well-informed researcher, or historian, the power structures at play, and the specific narratives this object is meant to present, should be explicitly defined and elaborated. By highlighting who wrote this book, for what audience, and how this represents a very white-euro-centric view of 18th-century colonial and Indigenous American interactions, the object itself (while still problematic in its ideology) serves as an example for digital users of the one-sided nature of many archival documents.
+   While they may be apparent to an archivist, well-informed researcher, or historian, the power structures at play and the specific narratives records present should be explicitly defined and elaborated. By highlighting who created a record, for what audience, and their biases and perceptions, we can acknowlede the one-sided nature of many archival documents and encourage critical reflection and analysis. 
 
 ## Why Redescription Matters
 
